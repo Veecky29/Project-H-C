@@ -1,0 +1,15 @@
+H-C week 2: 2x2 (input x loss) on a shared-trunk MLP, scored on clean targets only
+
+dataset   cond   n      mean        sd
+ETTm1     A      3   0.42445   0.00501
+ETTm1     B      3   0.42445   0.00501
+ETTm1     C      3   0.42445   0.00501
+ETTm1     D      2   0.42680   0.00410
+Weather   A      3   0.13680   0.00139
+Weather   B      3   0.14105   0.00106
+Weather   C      3   0.13667   0.00056
+Weather   D      3   0.14347   0.00101
+
+A all | B no-rain-input | C no-rain-loss | D neither
+Weather: A 0.13680, B 0.14105 (+3.1%), C 0.13667 (-0.1%), D 0.14347 (+4.9%)
+ETTm1 (no degenerate column): all four identical -> switches are no-ops
