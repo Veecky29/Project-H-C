@@ -1,0 +1,24 @@
+﻿synthetic base: T=24000 C=10  train windows (stride 4) / test windows = 4153 / 7009
+
+=== H1: degradation vs injected fraction (score on clean targets only) ===
+kind         k  frac        ci       mix   ci rel  mix rel
+none         0  0.0%   41.1697   50.0423    0.0%    0.0%
+noise        2 16.7%   41.1697   53.5767    0.0%    7.1%
+noise        5 33.3%   41.1697   56.6563    0.0%   13.2%
+noise       10 50.0%   41.1697   72.0026    0.0%   43.9%
+dup          2 16.7%   41.1697   53.6726    0.0%    7.3%
+dup          5 33.3%   41.1697   58.6772    0.0%   17.3%
+dup         10 50.0%   41.1697   69.6922    0.0%   39.3%
+shift        2 16.7%   41.1697   53.5574    0.0%    7.0%
+shift        5 33.3%   41.1697   58.4918    0.0%   16.9%
+shift       10 50.0%   41.1697   71.3351    0.0%   42.5%
+surrogate    2 16.7%   41.1697   53.1904    0.0%    6.3%
+surrogate    5 33.3%   41.1697   60.6653    0.0%   21.2%
+surrogate   10 50.0%   41.1697   70.9272    0.0%   41.7%
+
+=== H3: can detectors separate injected from clean? (AUROC, dup/shift are the verdict) ===
+kind            low_var    zero_frac  corr_target    collinear low_autocorr
+noise             0.400        0.500        0.000        0.000        1.000
+surrogate         0.500        0.500        0.000        0.000        1.000
+dup               0.400        0.500        0.080        0.020        1.000
+shift             0.340        0.500        0.000        0.040        1.000
